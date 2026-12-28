@@ -1,21 +1,21 @@
-# 免费 AI 套餐合集 — Never Pay for AI Again
+# Free AI Plans — Never Pay for AI Again
 
-Claude、ChatGPT、Google AI Pro、Grok 等官方免费 AI 套餐入口合集。粘贴 X 帖子链接，转发 + 关注，十秒解锁全部官方申请入口。
+Claude, ChatGPT, Google AI Pro, Grok and more — official free AI plans in one place. Paste the link to my X post, repost + follow, and unlock all official application links in about ten seconds.
 
-**在线访问：https://armorys.github.io/never-pay-ai/**
+**Live site: https://armorys.github.io/never-pay-ai/**
 
-**X 帖子（转发 + 关注解锁）：https://x.com/l1ackern/status/2137663784168947740**
+**X post (repost + follow to unlock): https://x.com/l1ackern/status/2137663784168947740**
 
-## 包含什么
+## What's inside
 
-- 6 个官方免费 AI 套餐入口（解锁后揭晓）
-- 全部直达官方页面，不经过第三方
-- 按价值排序，小字标注申请条件
+- 6 official free AI plans (revealed after unlocking)
+- Every button goes straight to the official page, no third parties
+- Sorted by value, with eligibility in the small print
 
-## 作者
+## Author
 
-[Armorys](https://github.com/Armorys) · [@l1ackern](https://x.com/l1ackern) · [导航站](https://r.lrbilool.com/) · [博客](https://www.lrbilool.com/)
+[Armorys](https://github.com/Armorys) · [@l1ackern](https://x.com/l1ackern) · [Link Hub](https://r.lrbilool.com/) · [Blog](https://www.lrbilool.com/)
 
-其他项目：[Awesome Telegram Bots CN](https://github.com/Armorys/awesome-telegram-bots-cn) · [MEIS](https://github.com/Armorys/MEIS) · [Skill Trojan Hunter](https://github.com/Armorys/skill-trojan-hunter)
+More projects: [Awesome Telegram Bots CN](https://github.com/Armorys/awesome-telegram-bots-cn) · [MEIS](https://github.com/Armorys/MEIS) · [Skill Trojan Hunter](https://github.com/Armorys/skill-trojan-hunter)
 
-关键词：免费 AI 套餐、Claude 免费、ChatGPT Pro 免费、Google AI Pro 免费、Grok Premium 免费试用、free AI plans、never pay for AI
+Keywords: free AI plans, Claude free, ChatGPT Pro free, Google AI Pro free, Grok Premium free trial, never pay for AI
