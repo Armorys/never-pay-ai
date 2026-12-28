@@ -200,7 +200,7 @@ var input=document.getElementById('postUrl'),toStep2=document.getElementById('to
 err=document.getElementById('err'),okNote=document.getElementById('okNote'),postId='';
 function validate(){
   var v=input.value.trim();
-  var m=v.match(/(?:x\.com|twitter\.com)\/l1ackern\/status\/(\d+)/i);
+  var m=v.match(/(?:x\.com|twitter\.com)\/l1ackern\/status\/(2137663784168947740)(?:[/?#]|$)/i);
   if(m){postId=m[1];toStep2.disabled=false;err.style.display='none';okNote.style.display='block';}
   else{postId='';toStep2.disabled=true;okNote.style.display='none';err.style.display=v?'block':'none';}
 }
