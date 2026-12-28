@@ -4,6 +4,8 @@ Claude、ChatGPT、Google AI Pro、Grok 等官方免费 AI 套餐入口合集。
 
 **在线访问：https://armorys.github.io/never-pay-ai/**
 
+**X 帖子（转发 + 关注解锁）：https://x.com/l1ackern/status/2137663784168947740**
+
 ## 包含什么
 
 - 6 个官方免费 AI 套餐入口（解锁后揭晓）
