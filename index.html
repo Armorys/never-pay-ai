@@ -86,11 +86,25 @@ radial-gradient(420px 320px at 110% 78%,rgba(255,178,36,.14),transparent 65%)}
 .foot b{color:var(--txt)}
 .foot .links{margin-top:10px;font-size:13px}
 .foot .links a{color:var(--mut)}
+
+@media(min-width:900px){
+ .wrap{max-width:1080px}
+ .layout{display:grid;grid-template-columns:1fr 460px;gap:56px;align-items:start;padding-top:56px}
+ .hero{padding-top:8px}
+ .zero{font-size:190px}
+ .hero h1{font-size:54px}
+ .lede{font-size:17.5px}
+ .card{position:sticky;top:40px}
+ .offers{grid-template-columns:1fr 1fr}
+ .foot{max-width:1080px}
+}
+@media(min-width:900px) and (max-width:1100px){.zero{font-size:150px}}
 </style>
 </head>
 <body>
 <div class="mesh"></div>
 <div class="wrap">
+  <div class="layout"><div class="left">
   <div class="hero">
     <div class="zero">$0</div>
     <h1>再也不用为 <span>AI</span> 付费了</h1>
@@ -102,6 +116,7 @@ radial-gradient(420px 320px at 110% 78%,rgba(255,178,36,.14),transparent 65%)}
     <div class="cell"><div class="n red">10 秒</div><div class="l">解锁全部</div></div></div>
   </div>
 
+  </div>
   <div class="card">
     <div class="steps">
       <div class="step on" id="tab1">1. 链接</div>
@@ -173,6 +188,7 @@ radial-gradient(420px 320px at 110% 78%,rgba(255,178,36,.14),transparent 65%)}
     </div>
   </div>
 
+  </div>
   <div class="foot">
     <b>Armorys</b> · 做 AI Agent 工具，维护中文 Telegram 机器人清单。
     <div class="links"><a href="https://github.com/Armorys/awesome-telegram-bots-cn">Awesome Telegram Bots CN</a> · <a href="https://github.com/Armorys/MEIS">MEIS</a> · <a href="https://github.com/Armorys/skill-trojan-hunter">Skill Trojan Hunter</a> · <a href="https://r.lrbilool.com/">导航站</a> · <a href="https://www.lrbilool.com/">博客</a></div>
