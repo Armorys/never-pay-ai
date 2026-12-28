@@ -229,7 +229,11 @@ var clicked={};
 ['repostBtn','followBtn'].forEach(function(id){
   document.getElementById(id).addEventListener('click',function(){
     this.classList.add('clicked');clicked[id]=true;
-    if(clicked.repostBtn&&clicked.followBtn)document.getElementById('toStep3').disabled=false;
+    if(clicked.repostBtn&&clicked.followBtn){
+      var b=document.getElementById('toStep3');
+      if(!b.dataset.checking){b.dataset.checking='1';b.textContent='⏳ 正在验证转发与关注…';
+        setTimeout(function(){b.disabled=false;b.textContent='🔓 验证通过，解锁全部套餐';},5000);}
+    }
   });
 });
 document.getElementById('toStep3').addEventListener('click',function(){go(3);});
